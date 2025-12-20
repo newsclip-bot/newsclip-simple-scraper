@@ -1,0 +1,11 @@
+{
+  "name": "newsclip-simple-scraper",
+  "version": "0.1.0",
+  "description": "Best-effort scraper stub for extracting titles/links from a page.",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
